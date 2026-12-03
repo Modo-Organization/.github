@@ -166,16 +166,16 @@ The admin dashboard monitors the platform across eight sections:
 
 The user-facing dashboard shows per-app usage over time, total device usage, points per day, and a list of apps that exceeded their limits.
 
-## 👥 Team
+## 👥 Team Members and Responsibilities
 
-| Name | GitHub | LinkedIn |
-|------|--------|----------|
-| Mahmoud Abdelaziz |  | [Link](https://www.linkedin.com/in/mahmoud-abdelaziz-240012347) |
-| Marwan Hussien | [Marwan-Hussein](https://github.com/Marwan-Hussein) | [Link](https://www.linkedin.com/in/marwanhussein9) |
-| Mohamed Ahmed | [mohamedahmed2005](https://github.com/mohamedahmed2005) | [Link](https://www.linkedin.com/in/mohamed-ahmed-ba0815307) |
-| Mohammed Atef | [Mohammed-3tef](https://github.com/Mohammed-3tef) | [Link](https://www.linkedin.com/in/marwanhussein9) |
-| Mustafa Ehab | [Eng-M0stafaEhab](https://github.com/Eng-M0stafaEhab) | [Link](https://www.linkedin.com/in/mustafa-ehab-aql) |
-| Mostafa Mahmoud | [mostafa-mahmoud-fathy](https://github.com/mostafa-mahmoud-fathy) | [Link](https://www.linkedin.com/in/mostafa-mahmoud-51b101324) |
+| Member | Responsibility |
+|---|---|
+| <a href="https://github.com/Mahmoudabdelaziz-2004"><img src="https://github.com/Mahmoudabdelaziz-2004.png" width="60px;" alt="Mahmoud Abdelaziz"/><br/><sub><b>Mahmoud Abdelaziz</b></sub></a><br/>[LinkedIn](https://www.linkedin.com/in/mahmoud-abdelaziz-240012347) | Data Scientist <br/> AI Engineer |
+| <a href="https://github.com/Marwan-Hussein"><img src="https://github.com/Marwan-Hussein.png" width="60px;" alt="Marwan Hussein"/><br/><sub><b>Marwan Hussein</b></sub></a><br/>[LinkedIn](https://www.linkedin.com/in/marwanhussein9) | Fullstack Developer |
+| <a href="https://github.com/mohamedahmed2005"><img src="https://github.com/mohamedahmed2005.png" width="60px;" alt="Mohamed Ahmed"/><br/><sub><b>Mohamed Ahmed</b></sub></a><br/>[LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-ba0815307) | Mobile Developer |
+| <a href="https://github.com/Mohammed-3tef"><img src="https://github.com/Mohammed-3tef.png" width="60px;" alt="Mohammed Atef"/><br/><sub><b>Mohammed Atef</b></sub></a><br/>[LinkedIn](https://www.linkedin.com/in/mohammed-atef-abd-elkader) | Backend Developer |
+| <a href="https://github.com/Eng-M0stafaEhab"><img src="https://github.com/Eng-M0stafaEhab.png" width="60px;" alt="Mustafa Ehab"/><br/><sub><b>Mustafa Ehab</b></sub></a><br/>[LinkedIn](https://www.linkedin.com/in/mustafa-ehab-aql) | Data Engineer <br/> AI Engineer |
+| <a href="https://github.com/mostafa-mahmoud-fathy"><img src="https://github.com/mostafa-mahmoud-fathy.png" width="60px;" alt="Mostafa Mahmoud"/><br/><sub><b>Mostafa Mahmoud</b></sub></a><br/>[LinkedIn](https://www.linkedin.com/in/mostafa-mahmoud-51b101324) | Mobile Developer |
 
 **Supervisor:** *Dr. Shimaa Galal* <br/>
 **Faculty of Computers and Artificial Intelligence, Cairo University**, Class of 2027
